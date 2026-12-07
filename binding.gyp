@@ -9,6 +9,7 @@
       ],
       "defines": [ "NAPI_DISABLE_CPP_EXCEPTIONS" ],
       "conditions": [
+        ["OS=='linux'", { "type": "none" }],
         ["OS=='win'", {
           "sources": [
             "native/win/node_system_module.cpp",

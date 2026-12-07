@@ -1,5 +1,9 @@
 "use strict";
 
+if (process.platform === "linux") {
+  module.exports = require("./linux-stub");
+} else {
+
 const path = require("path");
 const { execFileSync } = require("child_process");
 
@@ -312,3 +316,5 @@ class SystemUtils {
 
 module.exports = SystemUtils;
 module.exports.SystemUtils = SystemUtils;
+
+}
